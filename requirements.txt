@@ -1,0 +1,13 @@
+# Core orchestration (open-source, free)
+pipecat-ai[groq,azure,elevenlabs,silero,local,webrtc]==0.0.84
+
+# Pin av to a version with a prebuilt Windows wheel (14.4.0 has none and tries
+# to compile against FFmpeg). aiortc requires av>=14,<15; 14.2.0 satisfies it.
+av==14.2.0
+
+# Web server for phone (Twilio / SIP) mode
+fastapi==0.115.6
+uvicorn==0.34.0
+python-dotenv==1.0.1
+twilio==9.4.1
+websockets==13.1

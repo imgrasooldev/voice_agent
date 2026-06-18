@@ -1,0 +1,24 @@
+# --- SECRETS: never commit ---
+.env
+.env.local
+*.key
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.Python
+
+# Generated audio / test artifacts
+*.mp3
+*.wav
+
+# Tunnel binary (large)
+cloudflared.exe
+
+# Logs / OS
+*.log
+.DS_Store
+Thumbs.db
